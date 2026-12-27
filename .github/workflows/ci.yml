@@ -118,3 +118,8 @@ jobs:
             app/build/reports/lint-results-debug.html
           retention-days: 14
           if-no-files-found: ignore
+      - name: Upload APK
+        uses: actions/upload-artifact@v6
+        with:
+          name: apk
+          path: app/build/outputs/apk/debug/*.apk
